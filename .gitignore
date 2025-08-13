@@ -1,4 +1,5 @@
-pg-init-scripts
-csv_data
+data/
 .env
 .ipynb_checkpoints
+logs/
+postgres_data/
